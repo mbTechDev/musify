@@ -176,16 +176,7 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/yf5-LPhepfg/mqdefault.jpg",
     videoId: "yf5-LPhepfg",
   },
-  {
-    title:
-      "Lyrical | Saiyaara Title Song | Ahaan, Aneet | Tanishk Bagchi, Faheem Abdullah, Arslan| Irshad Kamil",
-    channelTitle: "YRF Music",
-    description:
-      "This isn't just a song, it's the feeling of love. Watch the lyrical video of Saiyaara title track that captures hearts with every word.",
-    publishedAt: "6/28/2025",
-    thumbnail: "https://i.ytimg.com/vi/jCVjudmnByk/mqdefault.jpg",
-    videoId: "jCVjudmnByk",
-  },
+
   {
     title: "Desperado (Lyrics) - Raghav feat. Tesher",
     channelTitle: "Mu6ic2.5",
@@ -243,16 +234,7 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/S2cJN8fUyrQ/mqdefault.jpg",
     videoId: "S2cJN8fUyrQ",
   },
-  {
-    title:
-      "Rim Jhim (Lyrical) | Jubin Nautiyal | Ami Mishra | Parth S, Diksha S | Kunaal V | Ashish P",
-    channelTitle: "T-Series",
-    description:
-      'Gulshan Kumar & T-Series presents Bhushan Kumar\'s "Rim Jhim" lyrical video song. This song is sung by Jubin Nautiyal, music ...',
-    publishedAt: "10/14/2021",
-    thumbnail: "https://i.ytimg.com/vi/87x5whfu0Fo/mqdefault.jpg",
-    videoId: "87x5whfu0Fo",
-  },
+
   {
     title: "@XeferRahman x Muza - Jhumka (Official Music Video)",
     channelTitle: "MUZA",
@@ -370,24 +352,7 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/a3Ue-LN5B9U/mqdefault.jpg",
     videoId: "a3Ue-LN5B9U",
   },
-  {
-    title: "Khoobsurat Lyrics - Stree 2",
-    channelTitle: "Vibe Bird",
-    description: "Lyrics video.",
-    publishedAt: "2024-08-10",
-    thumbnail: "https://i.ytimg.com/vi/spl0PfQDRjk/mqdefault.jpg",
-    videoId: "spl0PfQDRjk",
-  },
-  {
-    title:
-      "Bhalobashi Bole Dao Amay (ভালোবাসি বলে দাও আমায়) || Sondhi || Jony || Piran Khan || Bangla new song",
-    channelTitle: "Abdur RahMan",
-    description:
-      "Hey viewers, I am not the owner of this music. The main owner of this music is Piran Khan. Original song: https://youtu.be/Ot3BZcYCeZE",
-    publishedAt: "2021-12-08T06:32:32Z",
-    thumbnail: "https://i.ytimg.com/vi/rzrqOdCN-OA/mqdefault.jpg",
-    videoId: "rzrqOdCN-OA",
-  },
+
   {
     title: "PHURR Official Song",
     channelTitle: "Ishtar Music",
@@ -479,25 +444,6 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/zaFGQEIcetM/mqdefault.jpg",
     videoId: "zaFGQEIcetM",
   },
-  {
-    title:
-      "Finding Her - Kushagra & Vanshika Kashyap (Lyrics) | Lyrical Bam Hindi",
-    channelTitle: "LYRICAL BAM HINDI",
-    description:
-      "Finding Her - Kushagra & Vanshika Kashyap (Lyrics) | Lyrical Bam Hindi Lyrics: Jaana Tu Aata Nahi Sapno Se Jata Nahi Mil Jaye ...",
-    publishedAt: "2025-03-07T10:30:19Z",
-    thumbnail: "https://i.ytimg.com/vi/jsqJ0v2tQw8/mqdefault.jpg",
-    videoId: "jsqJ0v2tQw8",
-  },
-  {
-    title: "Nahin Milta - Bayaan | Lyrics | Retro Harmonics",
-    channelTitle: "Retro Harmonics",
-    description:
-      "Original song's link https://www.youtube.com/watch?v=umsrQSA2iOM Note: All credit goes to the original artist.",
-    publishedAt: "2020-07-09T21:39:50Z",
-    thumbnail: "https://i.ytimg.com/vi/8zCvgWeDqf4/mqdefault.jpg",
-    videoId: "8zCvgWeDqf4",
-  },
 
   {
     title:
@@ -509,7 +455,34 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/nUUnndYpneE/mqdefault.jpg",
     videoId: "nUUnndYpneE",
   },
-
+  {
+    title: "Tanveer Evan - Door Na Jaa (दूर ना जा) | Official Music Video",
+    channelTitle: "Tanveer Evan.",
+    description:
+      "Door Na Jaa” by Tanveer Evan is a heartfelt expression of love, heartbreak, and the stubborn ache of wanting someone back.",
+    publishedAt: "11/13/2026",
+    thumbnail: "https://i.ytimg.com/vi/AHF-EZocdSI/mqdefault.jpg",
+    videoId: "AHF-EZocdSI",
+  },
+  {
+    title: "Teri Hasi - Prankur Music (Official Music Audio)",
+    channelTitle: "Prankur Music",
+    description:
+      "Teri Hasi - Prankur Music (Official Music Audio) Song Credits Vocals - Prankur Music Music & Composer - Pranjal Das ...",
+    publishedAt: "11/9/2026",
+    thumbnail: "https://i.ytimg.com/vi/zu3hJ_0gHx4/mqdefault.jpg",
+    videoId: "zu3hJ_0gHx4",
+  },
+  {
+    title:
+      "Naam Sujal x Aanchal Tyagi x Hiten - Jhalak (Official Music Video) | Def Jam India",
+    channelTitle: "Naam Sujal",
+    description:
+      "HO TERE KAANO SE MILKE YEH GAANE FANAA. LISTEN NOW: https://umgindia.lnk.to/Jhalak Audio Credits: Vocals - Naam ...",
+    publishedAt: "11/12/2026",
+    thumbnail: "https://i.ytimg.com/vi/1kq5o4ET2p0/mqdefault.jpg",
+    videoId: "1kq5o4ET2p0",
+  },
   {
     title:
       "Dil Lagana Mana Tha (Official MV) Krish & Kishore Mondal | Kunaal V, Devv S | Sanam Johar Ashi Singh",
@@ -609,16 +582,7 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/xgN-QkJNOMc/mqdefault.jpg",
     videoId: "xgN-QkJNOMc",
   },
-  {
-    title:
-      "Avijog (Lyrics) | Tanveer Evan | অভিযোগ | Piran Khan | Official Lyrics Video",
-    channelTitle: "Band Lost Lyrics",
-    description:
-      "Avijog (Lyrics) | Tanveer Evan | অভিযোগ | Piran Khan| Best Friend | Lyrics Video @BandLostLyrics @TanveerEvan ...",
-    publishedAt: "2025-08-15T08:30:06Z",
-    thumbnail: "https://i.ytimg.com/vi/9XrCeDlrgNI/mqdefault.jpg",
-    videoId: "9XrCeDlrgNI",
-  },
+
   {
     title:
       "Sheesha (Official Music Video) | Mitta Ror ft. Swara Verma | Sorab Bedi | Niharika Tiwari",
@@ -707,15 +671,6 @@ let originalVideos = [
     publishedAt: "2020-10-14T03:30:11Z",
     thumbnail: "https://i.ytimg.com/vi/gU74mNz64VU/mqdefault.jpg",
     videoId: "gU74mNz64VU",
-  },
-  {
-    title: "Kavkaz - Starly (Lyrics)",
-    channelTitle: "The Penguins' Lyrics",
-    description:
-      'Kavkaz - Starly (Lyrics) "Alright, I got a starly" For more lyrics videos of the best songs on our channel Don\'t forget to like, ...',
-    publishedAt: "2026-04-30T14:01:12Z",
-    thumbnail: "https://i.ytimg.com/vi/bz9ebK7q254/mqdefault.jpg",
-    videoId: "bz9ebK7q254",
   },
 
   {
@@ -917,16 +872,7 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/v5LlVB3fqjY/mqdefault.jpg",
     videoId: "v5LlVB3fqjY",
   },
-  {
-    title:
-      "Keno Je Toke (কেন যে তোকে) | Mon Jaane Na | Yash | Mimi | Raj Barman | Dabbu | Prasen | SVF Music",
-    channelTitle: "SVF Music",
-    description:
-      "ভালবাসার মানুষকে চোখে হারায় মন, তাই তাকে আগলে রাখার কথা বলে এই গান!",
-    publishedAt: "2026-02-10T12:35:27Z",
-    thumbnail: "https://i.ytimg.com/vi/jfKS_jtdNMo/mqdefault.jpg",
-    videoId: "jfKS_jtdNMo",
-  },
+
   {
     title:
       "Tumi Bristi Cheyecho Bole | ( তুমি বৃষ্টি চেয়েছো বলে ) | Mahtim sakib | New Lyrical Song 2024",
