@@ -485,6 +485,131 @@ let originalVideos = [
   },
   {
     title:
+      "Shamiul Shezan - Brishti Hoye Firo (বৃষ্টি হয়ে ফিরো) | Official Lyric Video",
+    channelTitle: "Shamiul Shezan",
+    description:
+      'Shamiul Shezan Presents New bangla sad Song 2026 "Brishti Hoye Firo (বৃষ্টি হয়ে ফিরো)" . Hope You all love it.',
+    publishedAt: "5/14/2026",
+    thumbnail: "https://i.ytimg.com/vi/By_eU3kdp-4/mqdefault.jpg",
+    videoId: "By_eU3kdp-4",
+  },
+  {
+    title:
+      "JAAN-E-JAAN (Official Video): @adityarikhari | Farhan Khan | Ravator | Bhushan Kumar",
+    channelTitle: "T-Series",
+    description:
+      'Presenting the Official Music Video of "Jaan-E-Jaan" by Aditya Rikhari & Farhan Khan. Gulshan Kumar & T-Series Present ...',
+    publishedAt: "10/23/2026",
+    thumbnail: "https://i.ytimg.com/vi/Yn3I5ryeEcU/mqdefault.jpg",
+    videoId: "Yn3I5ryeEcU",
+  },
+  {
+    title: "Barsaat - Banjaare (Official Video)",
+    channelTitle: "Banjaare",
+    description:
+      "Sometimes the hardest thing is not losing someone. It's accepting that they have already moved on. “Barsaat” is a story of a girl ...",
+    publishedAt: "7/9/2026",
+    thumbnail: "https://i.ytimg.com/vi/ebZj_nrmH-c/mqdefault.jpg",
+    videoId: "ebZj_nrmH-c",
+  },
+  {
+    title: "Vellake Song Lyrics - Alekhya Harika | Vinay Shanmukh | Sugi Vijay",
+    channelTitle: "Aesthetic Feel",
+    description:
+      "Vellake Song Lyrics - Alekhya Harika | Vinay Shanmukh | Sugi Vijay #vellake #sugivijay #vinayshanmukh ...",
+    publishedAt: "10/13/2023",
+    thumbnail: "https://i.ytimg.com/vi/c0Xx8g2corI/mqdefault.jpg",
+    videoId: "c0Xx8g2corI",
+  },
+  {
+    title: "BbY WOw - KAROL G, Judeline &amp; rusowsky (lyrics)",
+    channelTitle: "lyrics land",
+    description:
+      "BbY WOw – KAROL G, Judeline & rusowsky (Lyrics) Enjoy the lyrics of BbY WOw by KAROL G, Judeline & rusowsky! ❤️ If you ...",
+    publishedAt: "11/13/2026",
+    thumbnail: "https://i.ytimg.com/vi/GGYpokMN-Vo/mqdefault.jpg",
+    videoId: "GGYpokMN-Vo",
+  },
+  {
+    title: "Qasam | Coke Studio Nu.WAV | Shae Gill x Afusic x Abdullah Kasumbi",
+    channelTitle: "Coke Studio Pakistan",
+    description:
+      "Aise dil dukha na.. #CokeStudioNuWAV Executive Producer: Kamal Khan Artist: Shae Gill Afusic Produced by: Abdullah Kasumbi ...",
+    publishedAt: "10/30/2026",
+    thumbnail: "https://i.ytimg.com/vi/iCQ1MfeI2d0/mqdefault.jpg",
+    videoId: "iCQ1MfeI2d0",
+  },
+  {
+    title:
+      "কদম-Kodom | Blue Jeans | একগুচ্ছ কদম হাতে, ভিজতে চাই তোমার সাথে | Music Of Heaven",
+    channelTitle: "Music Of Heaven",
+    description:
+      "Welcome to Music Of Heaven Your ultimate destination for music that moves you. From chill beats and lo-fi vibes to energetic ...",
+    publishedAt: "7/6/2025",
+    thumbnail: "https://i.ytimg.com/vi/vDlRUK9jFdE/mqdefault.jpg",
+    videoId: "vDlRUK9jFdE",
+  },
+  {
+    title:
+      "NAZR-E-KARAM (Official Video): Aditya Rikhari | Shreya Ghoshal | Between Distances | Bhushan Kumar",
+    channelTitle: "T-Series",
+    description:
+      'Presenting the Official Video of "Nazr-E-Karam" from the EP "Between Distances". Sung by Aditya Rikhari & Shreya Ghoshal, ...',
+    publishedAt: "11/20/2026",
+    thumbnail: "https://i.ytimg.com/vi/XJ2qetSLHQ8/mqdefault.jpg",
+    videoId: "XJ2qetSLHQ8",
+  },
+  {
+    title:
+      "Full Video: CHALE AANA | De De Pyaar De I Ajay Devgn, Tabu, Rakul Preet l Armaan M, Amaal M,Kunaal V",
+    channelTitle: "panchal Girl",
+    description:
+      "Full Video: CHALE AANA | De De Pyaar De I Ajay Devgn, Tabu, Rakul Preet l Armaan M, Amaal M,Kunaal V.",
+    publishedAt: "12/15/2024",
+    thumbnail: "https://i.ytimg.com/vi/g0Gw5nN4OMg/mqdefault.jpg",
+    videoId: "g0Gw5nN4OMg",
+  },
+  {
+    title:
+      "Heeriye (Official Video) Jasleen Royal ft Arijit Singh| Dulquer Salmaan| Aditya Sharma |Taani Tanvir",
+    channelTitle: "Jasleen Royal",
+    description:
+      "Heeriye #JasleenRoyal #ArijitSingh #DulquerSalmaan We re-wrote our forever - HEERIYE - is all yours now! ❤️ Out Now on all ...",
+    publishedAt: "7/25/2023",
+    thumbnail: "https://i.ytimg.com/vi/RLzC55ai0eo/mqdefault.jpg",
+    videoId: "RLzC55ai0eo",
+  },
+  {
+    title:
+      "Master-D - Tumi Jaio Na ft. Mumzy Stranger | BASS BOOSTED🔈 | New MP3 Song 2019",
+    channelTitle: "Syed Mahmudur Rahman",
+    description:
+      "Video Title: Master-D - Tumi Jaio Na ft. Mumzy Stranger | BASS BOOSTED   | New MP3 Song 2019 Music video by Master-D ...",
+    publishedAt: "6/27/2019",
+    thumbnail: "https://i.ytimg.com/vi/ZZY1xnk-WvM/mqdefault.jpg",
+    videoId: "ZZY1xnk-WvM",
+  },
+  {
+    title: "Dilruba Dilnasheen - Rito Riba (Lyrics)",
+    channelTitle: "Vibe Music",
+    description:
+      "Dilruba Dilnasheen - Rito Riba Stream/Download: (Lyrics): Qaabil-e-taareef tu apsara'on jaisi huu-ba-huu Dikhe nigaahon ko tu ...",
+    publishedAt: "11/15/2026",
+    thumbnail: "https://i.ytimg.com/vi/zAHISHz3cLg/mqdefault.jpg",
+    videoId: "zAHISHz3cLg",
+  },
+  {
+    title:
+      "যদি আবার দেখা হয় তোমার আমার - Jodi Abar Dekha Hoy Tomar Amar | Angel Noor | যদি আবার | Lyrics Video.",
+    channelTitle: "Lyrical Canvas",
+    description:
+      "Jodi Abar (Lyrics) | Angel Noor | যদি আবার | Official Music Video. Credit : @AngelNoorOfficials @LyricalCanvas08 Lyrics ...",
+    publishedAt: "10/25/2026",
+    thumbnail: "https://i.ytimg.com/vi/WAjfZqmSDVc/mqdefault.jpg",
+    videoId: "WAjfZqmSDVc",
+  },
+  {
+    title:
       "Dil Lagana Mana Tha (Official MV) Krish & Kishore Mondal | Kunaal V, Devv S | Sanam Johar Ashi Singh",
     channelTitle: "RDC Melodies",
     description:
