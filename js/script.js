@@ -146,18 +146,6 @@ singerArray.forEach((item) => {
 let originalVideos = [
   {
     title:
-      "Maanu - Jhol (Acoustic) | Annural Khalid | Abdullah Siddiqui | Asfand",
-    thumbnail: "https://i.ytimg.com/vi/BWczaSneA0Q/mqdefault.jpg",
-    videoId: "BWczaSneA0Q",
-    description:
-      "Maanu's 'Jhol (Acoustic)' is a soulful and serene acoustic rendition of the original song. Featuring Annural Khalid, Abdullah Siddiqui, and Asfand, this track offers a heartfelt performance with beautiful harmonies. It's a perfect song for unwinding and enjoying a calm musical moment.",
-    publishedAt: "2025-02-02",
-    channelTitle: "Maanu",
-    favorite: "<ion-icon name='heart-outline'></ion-icon>",
-  },
-
-  {
-    title:
       "Long Distance Love | Coke Studio Bangla | Season 3 | Ankan X Afrin | Shuvendu",
     channelTitle: "Coke Studio Bangla",
     description:
@@ -177,15 +165,6 @@ let originalVideos = [
     videoId: "yf5-LPhepfg",
   },
 
-  {
-    title: "Desperado (Lyrics) - Raghav feat. Tesher",
-    channelTitle: "Mu6ic2.5",
-    description:
-      "Desperado (Lyrics) - Raghav feat. Tesher Thanks for watching Subscribe for more videos Turn on notification for latest updates ...",
-    publishedAt: "6/5/2023",
-    thumbnail: "https://i.ytimg.com/vi/vK1nUdBfI2Q/mqdefault.jpg",
-    videoId: "vK1nUdBfI2Q",
-  },
   {
     title: "Pal Pal Lyrics - Afusic prod. by AliSoomroMusic",
     channelTitle: "Vibe Bird",
@@ -273,24 +252,7 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/YxJjFjP0crs/mqdefault.jpg",
     videoId: "YxJjFjP0crs",
   },
-  {
-    title: "Ariyan - Amay Kadao | Official Lyric Video",
-    channelTitle: "Ariyan Chowdhury",
-    description:
-      '"Amay Kadao" OUT NOW EVERYWHERE (Spotify, Apple Music, SoundCloud, iTunes, etc.). Official debut lyric video.',
-    publishedAt: "2023-01-12",
-    thumbnail: "https://i.ytimg.com/vi/BvlX-BriY9M/mqdefault.jpg",
-    videoId: "BvlX-BriY9M",
-  },
-  {
-    title:
-      "Tomar Obhishare (Lyrics) | Arifur Rahman Jony | তোমার অভিসারে | Lyrics Video",
-    channelTitle: "Fahad Mahmud 3.0",
-    description: "Lyrics video of Tomar Obhishare by Arifur Rahman Jony.",
-    publishedAt: "2026-07-28",
-    thumbnail: "https://i.ytimg.com/vi/z3CYgwLdFzo/mqdefault.jpg",
-    videoId: "z3CYgwLdFzo",
-  },
+
   {
     title:
       "Sawari si surat jo tanne tadpaye re thumak thumak matke (Lyrics) Udi Udi - Aneesh Poojari, Sarkar",
@@ -368,23 +330,7 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/G068mtnQeyw/mqdefault.jpg",
     videoId: "G068mtnQeyw",
   },
-  {
-    title: "Aram Aata Hai Deedar Se Tere",
-    channelTitle: "LOFI Music Vibes",
-    description: "Lofi vibes track.",
-    publishedAt: "2022-07-08T13:53:58Z",
-    thumbnail: "https://i.ytimg.com/vi/uilRUXA4FS4/mqdefault.jpg",
-    videoId: "uilRUXA4FS4",
-  },
 
-  {
-    title: "Barbaad Song | Saiyaara",
-    channelTitle: "YRF",
-    description: "Emotional Bollywood song.",
-    publishedAt: "2025-06-10",
-    thumbnail: "https://i.ytimg.com/vi/0v5eHPfy5Lk/mqdefault.jpg",
-    videoId: "0v5eHPfy5Lk",
-  },
   {
     title: "Samjho Na",
     channelTitle: "Aditya Rikhari",
@@ -480,16 +426,6 @@ let originalVideos = [
     videoId: "zaFGQEIcetM",
   },
 
-  {
-    title:
-      "Ke ab kuch hosh nahi hai Tu mujhko pila degi kya (Lyrics) Paaro - Aditya Rikhari",
-    channelTitle: "Good Vibes",
-    description:
-      "Good Vibes – Your go-to channel for uplifting and positive music! Enjoy lyric videos of feel-good songs across genres that spread ...",
-    publishedAt: "2025-04-08T04:38:05Z",
-    thumbnail: "https://i.ytimg.com/vi/nUUnndYpneE/mqdefault.jpg",
-    videoId: "nUUnndYpneE",
-  },
   {
     title: "Tanveer Evan - Door Na Jaa (दूर ना जा) | Official Music Video",
     channelTitle: "Tanveer Evan.",
@@ -646,17 +582,6 @@ let originalVideos = [
   },
 
   {
-    title:
-      "Shorbonash | সর্বনাশ | Nobel Mahmud | Shuvo Hamim | Official Lyrics Video | Smoke Tube",
-    channelTitle: "Smoke Tube",
-    description:
-      "Shorbonash | সর্বনাশ | Nobel Mahmud | Shuvo Hamim | Official Lyrics Video | Bangla Rap 2024 | Smoke Tube Thanks for ...",
-    publishedAt: "2024-04-28T15:59:58Z",
-    thumbnail: "https://i.ytimg.com/vi/7osi8mh-ad0/mqdefault.jpg",
-    videoId: "7osi8mh-ad0",
-  },
-
-  {
     title: "AUR - Tu hai kahan (Lyrics)",
     channelTitle: "Vibe Music",
     description:
@@ -666,26 +591,6 @@ let originalVideos = [
     videoId: "8GkPMG8IwBQ",
   },
 
-  {
-    title:
-      "MERI ZINDAGI HAI TU - OST | BILAL ABBAS | HANIA AAMIR | ASIM AZHAR | SABRI SISTERS | ARY DIGITAL",
-    channelTitle: "ARY Digital HD",
-    description:
-      "AUDIO: MERI ZINDAGI HAI TU - OST | BILAL ABBAS | HANIA AAMIR | ASIM AZHAR | SABRI SISTERS | ARY DIGITAL Watch all ...",
-    publishedAt: "2025-11-18T11:17:13Z",
-    thumbnail: "https://i.ytimg.com/vi/myJ7x029Ves/mqdefault.jpg",
-    videoId: "myJ7x029Ves",
-  },
-
-  {
-    title:
-      "DIDHA - দ্বিধা | BORBAAD | SHAKIB KHAN | PRITOM HASAN | IDHIKA PAUL",
-    channelTitle: "Pritom Hasan",
-    description: "কখনো রোদ তুমি, কখনো জোৎস্না...",
-    publishedAt: "2025-03-14T13:01:05Z",
-    thumbnail: "https://i.ytimg.com/vi/jFHnz-B2Kas/mqdefault.jpg",
-    videoId: "jFHnz-B2Kas",
-  },
   {
     title: "Beni Khuley বেণী খুলে habib wahid New Video Song",
     channelTitle: "Ovijit Dey",
@@ -722,16 +627,6 @@ let originalVideos = [
     publishedAt: "2024-07-07T09:00:06Z",
     thumbnail: "https://i.ytimg.com/vi/BmjeIftRgzU/mqdefault.jpg",
     videoId: "BmjeIftRgzU",
-  },
-  {
-    title:
-      "Mon Bojhe na || Bangla new sad song || Tanveer Evan er song || It's FAHIM ꨄ World ツ",
-    channelTitle: "It's FAHIM ꨄ World ツ",
-    description:
-      "bangla_lyrical_song #It'sFAHIMꨄWorldツ #mon_bojhena#tanveerevan #bangla_lofi_remix #bangla_song #bangla_newsong ...",
-    publishedAt: "2021-09-22T03:59:46Z",
-    thumbnail: "https://i.ytimg.com/vi/xgN-QkJNOMc/mqdefault.jpg",
-    videoId: "xgN-QkJNOMc",
   },
 
   {
@@ -784,16 +679,6 @@ let originalVideos = [
   },
 
   {
-    title: "Anuv Jain - Husn (Lyrics)",
-    channelTitle: "THE LYRICIST",
-    description:
-      "Audio Credits: Song - Husn Singer - Anuv Jain Music production - Angad Bahra, PUNA Recorded, Mixed and Mastered - Angad ...",
-    publishedAt: "2023-12-02T07:10:00Z",
-    thumbnail: "https://i.ytimg.com/vi/tzSXjwkFnVc/mqdefault.jpg",
-    videoId: "tzSXjwkFnVc",
-  },
-
-  {
     title:
       "Arijit Singh, White Noise Collectives, Amitabh Bhattacharya - Sitaare (Lyric Video)",
     channelTitle: "SonyMusicIndiaVEVO",
@@ -812,16 +697,6 @@ let originalVideos = [
     publishedAt: "2026-05-25T13:00:30Z",
     thumbnail: "https://i.ytimg.com/vi/IqMYoiKbOPo/mqdefault.jpg",
     videoId: "IqMYoiKbOPo",
-  },
-
-  {
-    title: "MC STΔN - EK DIN PYAAR | TADIPAAR | 2K20",
-    channelTitle: "MC STAN",
-    description:
-      "PYAAR KAR TRACK : Singer / performer: MC Stan Music Composer: MC Stan Author / Lyrics: MC Stan STAY CONNECTED ...",
-    publishedAt: "2020-10-14T03:30:11Z",
-    thumbnail: "https://i.ytimg.com/vi/gU74mNz64VU/mqdefault.jpg",
-    videoId: "gU74mNz64VU",
   },
 
   {
@@ -854,15 +729,6 @@ let originalVideos = [
     publishedAt: "2025-12-29T14:37:01Z",
     thumbnail: "https://i.ytimg.com/vi/7Ga5hfe9fd0/mqdefault.jpg",
     videoId: "7Ga5hfe9fd0",
-  },
-
-  {
-    title: "Eki Chowa - Hridoy khan.flv",
-    channelTitle: "BadBoy Limon",
-    description: "",
-    publishedAt: "2011-10-15T11:47:49Z",
-    thumbnail: "https://i.ytimg.com/vi/pixr4td9SGY/mqdefault.jpg",
-    videoId: "pixr4td9SGY",
   },
 
   {
@@ -903,15 +769,6 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/Bee356TPLEw/mqdefault.jpg",
     videoId: "Bee356TPLEw",
   },
-  {
-    title: '"dudka beat" - фрози (frozy), whyslow',
-    channelTitle: "фрози",
-    description:
-      "frozy & whyslow - dudka beat Listen everywhere: https://lnk.to/frozy-dudkabeat frozy: https://linktr.ee/frozy808 bigmike: ...",
-    publishedAt: "2026-08-27T21:20:38Z",
-    thumbnail: "https://i.ytimg.com/vi/35Q9BFl0msE/mqdefault.jpg",
-    videoId: "35Q9BFl0msE",
-  },
 
   {
     title:
@@ -945,15 +802,6 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/6J4UetZWWuM/mqdefault.jpg",
     videoId: "6J4UetZWWuM",
   },
-  {
-    title: "EMIWAY - FIRSE MACHAYENGE (OFFICIAL MUSIC VIDEO)",
-    channelTitle: "Emiway Bantai",
-    description:
-      "Music - Tony James Artist & lyrics - Emiway Bantai Starring - SWAALINA K Filmed/Visuals/Edited by - Nishan Bhujel Brolls ...",
-    publishedAt: "2020-02-14T09:42:42Z",
-    thumbnail: "https://i.ytimg.com/vi/zaCbuB3w0kg/mqdefault.jpg",
-    videoId: "zaCbuB3w0kg",
-  },
 
   {
     title:
@@ -985,16 +833,7 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/yH7eDWTH5iM/mqdefault.jpg",
     videoId: "yH7eDWTH5iM",
   },
-  {
-    title:
-      "Ishq De Fanniyar - Female | Fukrey Returns | Pulkit Samrat & Priya Anand | Jyotica Tangri | Lyrical",
-    channelTitle: "Zee Music Company",
-    description:
-      "To Stream & Download Full Song: Spotify - https://bit.ly/4vDcvV8 JioSaavn - https://bit.ly/4vEjz3V Gaana - https://bit.ly/4tnRgFy ...",
-    publishedAt: "2026-04-17T13:49:38Z",
-    thumbnail: "https://i.ytimg.com/vi/7SEFsalTzHQ/mqdefault.jpg",
-    videoId: "7SEFsalTzHQ",
-  },
+
   {
     title:
       "JAWAN: Chaleya (Hindi) | Shah Rukh Khan | Nayanthara | Atlee | Anirudh | Arijit S, Shilpa R | Kumaar",
@@ -1006,13 +845,62 @@ let originalVideos = [
     videoId: "VAdGW7QDJiU",
   },
   {
-    title: "Shakira & Burna Boy - Dai Dai (Lyrics) World Cup Song 2026",
-    channelTitle: "DeepFrequency",
+    title: "Kya Mujhe Pyaar Hai - Unplugged Cover | Vicky Singh | Woh Lamhe",
+    channelTitle: "Pehchan Music",
     description:
-      "Shakira & Burna Boy - Dai Dai (Lyric Video) World Cup Song 2026 Stream/Download: Shakira ...",
-    publishedAt: "2026-07-10T12:46:50Z",
-    thumbnail: "https://i.ytimg.com/vi/jkY4w7e1D4c/mqdefault.jpg",
-    videoId: "jkY4w7e1D4c",
+      'Feel Nostalgia with this soothing unplugged cover of "Kya Mujhe Pyaar Hai" by Vicky Singh Cover Song Credits: Vocals: Vicky ...',
+    publishedAt: "2019-05-22T15:21:13Z",
+    thumbnail: "https://i.ytimg.com/vi/TUTFaDE798k/mqdefault.jpg",
+    videoId: "TUTFaDE798k",
+  },
+  {
+    title:
+      "Prem Tumi (Lyrics) | প্রেম তুমি | Tahsan | Cd Choice | Music Network | New Lyrics Video",
+    channelTitle: "Music Network",
+    description:
+      "tahsan_khan #bangla_lyrics_video #song ───────────────────────────── • All Right Reserved ...",
+    publishedAt: "2025-02-04T13:50:35Z",
+    thumbnail: "https://i.ytimg.com/vi/KJbJvKmRfDk/mqdefault.jpg",
+    videoId: "KJbJvKmRfDk",
+  },
+  {
+    title:
+      "REHBARA (Lyrics) - Abhijeet Srivastava | 7Alfaaz | Latest Romantic Song 2026",
+    channelTitle: "7Alfaaz",
+    description:
+      'REHBARA (Lyrics) - Abhijeet Srivastava | 7Alfaaz | Latest Romantic Song 2026 ▻ Song Info: "REHBARA" is a romantic track by ...',
+    publishedAt: "2026-08-26T18:39:06Z",
+    thumbnail: "https://i.ytimg.com/vi/zbzUPaJD-Ok/mqdefault.jpg",
+    videoId: "zbzUPaJD-Ok",
+  },
+  {
+    title:
+      "Malang Title Track - 8K Video Song | Aditya Roy K,Disha P,Anil K, Kunal K,Haarsh L | Ved S | Mohit S",
+    channelTitle: "T-Series",
+    description:
+      'Presenting 8K Full Video Song of the "Malang Title Track". Song Credits: Song : Malang Title Track Music : Ved Sharma Singer ...',
+    publishedAt: "2026-12-09T11:30:09Z",
+    thumbnail: "https://i.ytimg.com/vi/jhuEYqXFJfo/mqdefault.jpg",
+    videoId: "jhuEYqXFJfo",
+  },
+  {
+    title: "Reha - Vanshh | Lyrics",
+    channelTitle: "ta editor",
+    description:
+      "Contract To Paid Collaboration. Follow My Social: https://www.instagram.com/ta.editss/ https://twitter.com/talibanwar42/",
+    publishedAt: "2026-05-28T14:00:17Z",
+    thumbnail: "https://i.ytimg.com/vi/peKkpI2kWN4/mqdefault.jpg",
+    videoId: "peKkpI2kWN4",
+  },
+  {
+    title:
+      "Akhiyaan Gulaab (Song): Shahid Kapoor, Kriti Sanon | Mitraz | Teri Baaton Mein Aisa Uljha Jiya",
+    channelTitle: "T-Series",
+    description:
+      'Everyone Grooves When They Dance! Presenting the Song "Akhiyaan Gulaab" From the Upcoming Film "Teri Baaton Mein Aisa ...',
+    publishedAt: "2024-01-24T06:02:12Z",
+    thumbnail: "https://i.ytimg.com/vi/GvXDq-P1NB8/mqdefault.jpg",
+    videoId: "GvXDq-P1NB8",
   },
   {
     title: "KALYANI [LYRICS] - SHREYA GHOSHAL | ARJN | KDS | FIFTY4 | RONN",
