@@ -911,16 +911,18 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/v5LlVB3fqjY/mqdefault.jpg",
     videoId: "v5LlVB3fqjY",
   },
-
   {
     title:
-      "Tumi Bristi Cheyecho Bole | ( তুমি বৃষ্টি চেয়েছো বলে ) | Mahtim sakib | New Lyrical Song 2024",
-    channelTitle: "ABACUS ORIGINALS",
+      "Onek Kore Pabo | অনেক করে পাবো | Slowed And Reverb | Bangla New Song | Edit By Only Bangla Music",
+    channelTitle: "Only Bangla Music",
     description:
-      'Today, we have brought to you a beautiful song "Tumi bristi cheyecho bole" ( তুমি বৃষ্টি চেয়েছো বলে ) from ...',
-    publishedAt: "2024-08-01T06:36:16Z",
-    thumbnail: "https://i.ytimg.com/vi/4vPKLGz0bU4/mqdefault.jpg",
-    videoId: "4vPKLGz0bU4",
+      "Onek Kore Pabo | অনেক করে পাবো | Slowed And Reverb | Bangla New Song | Edit By Only Bangla Music Song ; Onek ...",
+    favorite:
+      '<ion-icon style="color: rgb(0 197 197);" name="heart-outline"></ion-icon>',
+    isfavorite: true,
+    publishedAt: "06/06/2026",
+    thumbnail: "https://i.ytimg.com/vi/gSGHTJg3-hw/mqdefault.jpg",
+    videoId: "gSGHTJg3-hw",
   },
   {
     title: "Tanveer Evan - Royaa Main (रोया मैं) | Official Music Video",
