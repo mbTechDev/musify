@@ -919,7 +919,6 @@ let originalVideos = [
       "Onek Kore Pabo | অনেক করে পাবো | Slowed And Reverb | Bangla New Song | Edit By Only Bangla Music Song ; Onek ...",
     favorite:
       '<ion-icon style="color: rgb(0 197 197);" name="heart-outline"></ion-icon>',
-    isfavorite: true,
     publishedAt: "06/06/2026",
     thumbnail: "https://i.ytimg.com/vi/gSGHTJg3-hw/mqdefault.jpg",
     videoId: "gSGHTJg3-hw",
