@@ -740,16 +740,7 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/C1c08UL9-AM/mqdefault.jpg",
     videoId: "C1c08UL9-AM",
   },
-  {
-    title:
-      "Chalray Chalray Waal - Tu Sanwal Phul Kasturi Song | Female Version |",
-    channelTitle: "MusicWord",
-    description:
-      "viralvideo #punjabisong #chalrechalrewaal #femaleversion Chalrey Chalrey Waal – Acoustic Version | Soothing Punjabi/Saraiki ...",
-    publishedAt: "2026-10-14T10:30:23Z",
-    thumbnail: "https://i.ytimg.com/vi/8GudgjrX1aI/mqdefault.jpg",
-    videoId: "8GudgjrX1aI",
-  },
+
   {
     title: "Alfaaz - Hamza Malik, Zain Zohaib | Lyrics",
     channelTitle: "ta editor",
