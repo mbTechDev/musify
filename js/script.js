@@ -456,7 +456,7 @@ let originalVideos = [
   },
   {
     title:
-      "Shamiul Shezan - Brishti Hoye Firo (বৃষ্টি হয়ে ফিরো) | Official Lyric Video",
+      "Shamiul Shezan - Brishti Hoye Firo (বৃষ্টি হয়ে ফিরো) | Official Lyric Video",
     channelTitle: "Shamiul Shezan",
     description:
       'Shamiul Shezan Presents New bangla sad Song 2026 "Brishti Hoye Firo (বৃষ্টি হয়ে ফিরো)" . Hope You all love it.',
@@ -562,7 +562,7 @@ let originalVideos = [
   },
   {
     title:
-      "যদি আবার দেখা হয় তোমার আমার - Jodi Abar Dekha Hoy Tomar Amar | Angel Noor | যদি আবার | Lyrics Video.",
+      "যদি আবার দেখা হয় তোমার আমার - Jodi Abar Dekha Hoy Tomar Amar | Angel Noor | যদি আবার | Lyrics Video.",
     channelTitle: "Lyrical Canvas",
     description:
       "Jodi Abar (Lyrics) | Angel Noor | যদি আবার | Official Music Video. Credit : @AngelNoorOfficials @LyricalCanvas08 Lyrics ...",
@@ -1090,6 +1090,7 @@ let originalVideos = [
   },
 ];
 originalVideos.sort(() => Math.random() - 0.5);
+const builtInVideos = [...originalVideos]; // never overwritten (used for offline search)
 
 let fav = JSON.parse(localStorage.getItem("fav")) || [];
 let isPlaying = false;
@@ -1099,52 +1100,118 @@ let videos = [];
 let player, duration;
 let current = 0;
 
-// originalVideos.sort(() => Math.random() - 0.5);
+// ===== PLAYER STATE (fix) =====
+let playingList = []; // snapshot of the list that is currently playing
+let playerReady = false;
+let pendingVideoId = null;
+let errorCount = 0;
+let fetchId = 0;
+const currentVideo = () => (playingList.length ? playingList : videos)[current];
 
 // ======= FETCH FUNCTION  =======
 
-function fetchFunction(val) {
-  const query = encodeURIComponent(`${val} official song full`);
-  const apiKey = "AIzaSyDUR8uyyL2l56apdcSB7RQBs7Kr20k-hUM";
+// ⚠️ Put your NEW (restricted) YouTube Data API v3 key here.
+// The old key was public, so revoke it in Google Cloud Console.
+// Without a valid key (or if the quota is finished) the app automatically
+// searches inside the built-in song list instead.
+const YT_API_KEY = "AIzaSyDUR8uyyL2l56apdcSB7RQBs7Kr20k-hUM";
 
-  const apiUrl = `https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=50&q=${query}&videoCategoryId=10&key=${apiKey}`;
+// Search inside the built-in list (works without any API key)
+function localSearch(val) {
+  const stop = [
+    "best",
+    "songs",
+    "song",
+    "official",
+    "full",
+    "mashup",
+    "new",
+    "tranding",
+    "trending",
+    "love",
+    "heartbreak",
+    "collection",
+    "musify",
+    "custom",
+    String(new Date().getFullYear()),
+  ];
+  const words = String(val)
+    .toLowerCase()
+    .split(/[^a-z0-9\u0980-\u09FF]+/)
+    .filter((w) => w.length > 2 && !stop.includes(w));
+
+  if (!words.length) return [...builtInVideos];
+
+  const found = builtInVideos.filter((v) => {
+    const text = `${v.title} ${v.channelTitle}`.toLowerCase();
+    return words.some((w) => text.includes(w));
+  });
+
+  return found.length ? found : [...builtInVideos];
+}
+
+function fetchFunction(val) {
+  const reqId = ++fetchId; // used to ignore stale responses
+
+  const finish = (list) => {
+    if (reqId !== fetchId) return; // a newer search already started
+    videos = list;
+    checkFavorites();
+    setTimeout(() => {
+      message.style.display = videos.length === 0 ? "block" : "none";
+    }, 50);
+    LoadVideo();
+  };
+
+  const fallback = (reason) => {
+    console.warn("YouTube search not used, showing local results:", reason);
+    // setTimeout so callers that reset `videos` right after fetchFunction()
+    // don't overwrite the result
+    setTimeout(() => finish(localSearch(val)), 0);
+  };
+
+  if (!YT_API_KEY || YT_API_KEY === "YOUR_NEW_API_KEY") {
+    fallback("No API key set");
+    return;
+  }
+
+  const query = encodeURIComponent(`${val} official song full`);
+  const apiUrl = `https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=50&q=${query}&videoCategoryId=10&key=${YT_API_KEY}`;
 
   fetch(apiUrl)
     .then((res) => res.json())
     .then((data) => {
-      videos = data.items?.length
-        ? data.items.map((item) => {
-            const favStatus = fav.some((f) => f.videoId === item.id.videoId);
-            return {
-              title: item.snippet.title,
-              description: item.snippet.description,
-              publishedAt: item.snippet.publishedAt,
-              channelTitle: item.snippet.channelTitle,
-              thumbnail: item.snippet.thumbnails.medium.url,
-              videoId: item.id.videoId,
-              favorite: favStatus
-                ? `<ion-icon style="color:rgb(0 197 197);" name="heart-outline"></ion-icon>`
-                : `<ion-icon name="heart-outline"></ion-icon>`,
-              isfavorite: favStatus,
-            };
-          })
-        : [...originalVideos];
-      if (data.items?.length) originalVideos = [...videos];
-      checkFavorites();
-      setTimeout(() => {
-        message.style.display = videos.length === 0 ? "block" : "none";
-      }, 50);
-      LoadVideo();
+      if (data.error) {
+        fallback(data.error.message); // invalid key, quota exceeded, etc.
+        return;
+      }
+      if (!data.items?.length) {
+        fallback("No results from YouTube");
+        return;
+      }
+
+      const list = data.items
+        .filter((item) => item.id && item.id.videoId)
+        .map((item) => {
+          const favStatus = fav.some((f) => f.videoId === item.id.videoId);
+          return {
+            title: item.snippet.title,
+            description: item.snippet.description,
+            publishedAt: item.snippet.publishedAt,
+            channelTitle: item.snippet.channelTitle,
+            thumbnail: item.snippet.thumbnails.medium.url,
+            videoId: item.id.videoId,
+            favorite: favStatus
+              ? `<ion-icon style="color:rgb(0 197 197);" name="heart-outline"></ion-icon>`
+              : `<ion-icon name="heart-outline"></ion-icon>`,
+            isfavorite: favStatus,
+          };
+        });
+
+      if (reqId === fetchId) originalVideos = [...list];
+      finish(list);
     })
-    .catch((err) => {
-      console.error("Error fetching videos:", err);
-      videos = [...originalVideos];
-      checkFavorites();
-      setTimeout(() => {
-        message.style.display = videos.length === 0 ? "block" : "none";
-      }, 50);
-      LoadVideo();
-    });
+    .catch((err) => fallback(err));
 }
 
 function checkFavorites() {
@@ -1219,34 +1286,28 @@ function LoadVideo() {
     musicList.appendChild(musicsLi);
 
     musicsLi.onclick = function () {
-      current = index;
+      playingList = [...videos]; // freeze the list we are playing from
       sideBar.classList.remove("sideActive");
       bottomPlay.classList.add("z-[99]");
       bottomPlay.classList.remove("z-10");
-
-      selectedSongs();
-
       playerSection.style.display = nowPlayingSection.style.display = "block";
-      document.title = item.title;
-
-      if (player) player.destroy();
-      boxPlayer();
-      nowPlay();
-      createPlayer(videos[current].videoId, loopMode);
-
-      // Seek control
-      musicSlider.oninput = () =>
-        player.seekTo((musicSlider.value / 100) * duration, true);
+      playSong(index);
     };
   });
+
+  // keep the highlight after the list is re-rendered
+  selectedSongs();
 }
 
 // ======= BOX PLAYER =======
 
 function boxPlayer() {
+  const cv = currentVideo();
+  if (!cv) return;
+
   // Short title
 
-  let strArray = videos[current].title.slice(0, 20).split("");
+  let strArray = cv.title.slice(0, 20).split("");
 
   // Disable previous Btn if playing first video
 
@@ -1256,7 +1317,7 @@ function boxPlayer() {
   <span class="relative">
 
   <img class="w-[80px] h-[50px] rounded-md shadow-xl" src="${
-    videos[current].thumbnail
+    cv.thumbnail
   }" alt="">
 
                   <div
@@ -1278,10 +1339,10 @@ function boxPlayer() {
 `;
 
   let favorite = musicBox.querySelector(".favorite");
-  favorite.innerHTML = videos[current].favorite;
+  favorite.innerHTML = cv.favorite;
 
   favorite.onclick = () => {
-    let video = videos[current];
+    let video = currentVideo();
     video.isfavorite = !video.isfavorite;
 
     if (video.isfavorite) {
@@ -1326,49 +1387,57 @@ function boxPlayer() {
     favorite.innerHTML = video.favorite;
   };
 }
-// ======= CREATE PLAYER FUNCTION =======
+
+// ======= PLAYER (fixed) =======
 
 let loopMode = "off";
 
-function createPlayer(videoId, loopType = "off") {
-  const videoIds = videos.map((v) => v.videoId);
-  let vars = { playlist: videoIds.join(",") };
+// Play the song at `index` of playingList
+function playSong(index) {
+  if (!playingList.length) return;
+  current = (index + playingList.length) % playingList.length;
+  const video = playingList[current];
 
-  if (loopType === "off") vars = { loop: 1, playlist: videoIds.join(",") };
-  else if (loopType === "on") vars = { loop: 1, playlist: videoId };
+  document.title = `▶️ ${video.title}`;
+  boxPlayer();
+  nowPlay();
+  selectedSongs();
 
-  if (player) player.destroy();
+  if (!player) {
+    pendingVideoId = video.videoId;
+    createPlayer();
+  } else if (!playerReady) {
+    pendingVideoId = video.videoId;
+  } else {
+    player.loadVideoById(video.videoId);
+  }
+}
+
+// Create the YouTube player ONCE (never destroyed)
+function createPlayer() {
+  // YouTube iframe API not loaded yet -> try again shortly
+  if (!window.YT || !YT.Player) {
+    setTimeout(createPlayer, 300);
+    return;
+  }
 
   player = new YT.Player("player", {
-    videoId: videoId,
-    playerVars: vars,
-
+    playerVars: { playsinline: 1 },
     events: {
       onReady: () => {
-        duration = player.getDuration();
-        playPause();
-        nextPreviousPlayer();
-        // ✅ Load full playlist initially
-        player.loadPlaylist(videoIds, current);
+        playerReady = true;
 
-        let savedVolume = localStorage.getItem("vol") || 100;
-
-        if (player) {
-          player.setVolume(Number(savedVolume));
-          volume.value = Number(savedVolume);
-
-          volume.onchange = function () {
-            let newVol = window.innerWidth <= 500 ? 100 : this.value;
-
-            player.setVolume(newVol);
-            this.value = newVol;
-
-            localStorage.setItem("vol", newVol);
-          };
-        }
+        const savedVolume = Number(localStorage.getItem("vol")) || 100;
+        player.setVolume(savedVolume);
+        volume.value = savedVolume;
+        volume.onchange = function () {
+          const newVol = window.innerWidth <= 500 ? 100 : this.value;
+          player.setVolume(newVol);
+          this.value = newVol;
+          localStorage.setItem("vol", newVol);
+        };
 
         // Handle mute/unmute
-
         if (isMuted) {
           player.mute();
           muteOrUnmute.innerHTML = `<ion-icon name="volume-mute" class="mb-[-6px]"></ion-icon>`;
@@ -1377,17 +1446,32 @@ function createPlayer(videoId, loopType = "off") {
           muteOrUnmute.innerHTML = `<ion-icon name="volume-high" class="mb-[-6px]"></ion-icon>`;
         }
 
-        // Update music slider
-        setInterval(() => {
-          if (player && player.getCurrentTime) {
-            musicSlider.value = (player.getCurrentTime() / duration) * 100;
-          }
-        }, 500);
+        if (pendingVideoId) {
+          player.loadVideoById(pendingVideoId);
+          pendingVideoId = null;
+        }
       },
       onStateChange: onPlayerStateChange,
+      onError: () => {
+        // video removed / embedding disabled -> skip to the next one
+        errorCount++;
+        if (errorCount < playingList.length) playSong(current + 1);
+      },
     },
   });
 }
+
+// One slider updater + one seek handler (created once)
+setInterval(() => {
+  if (player && playerReady && player.getCurrentTime && duration) {
+    musicSlider.value = (player.getCurrentTime() / duration) * 100;
+  }
+}, 500);
+
+musicSlider.oninput = () => {
+  if (player && playerReady)
+    player.seekTo((musicSlider.value / 100) * duration, true);
+};
 
 submit.onclick = function () {
   if (searchBar.value !== "") {
@@ -1431,27 +1515,33 @@ searchBar.addEventListener("keydown", (e) => {
 // nowPlayingSection
 
 function nowPlay() {
+  const cv = currentVideo();
+  if (!cv) return;
+
   nowPlayingSection.style.display = "block";
 
   nowPlayingImg.innerHTML = `
     <img
       class="rounded-lg shadow-2xl w-full h-full"
-      src="https://i.ytimg.com/vi/${videos[current].videoId}/maxresdefault.jpg"
+      src="https://i.ytimg.com/vi/${cv.videoId}/maxresdefault.jpg"
       alt=""
     />
   `;
 
-  Nowsong.innerHTML = `${videos[current].title}`;
-  description.innerHTML = `${videos[current].description}`;
-  from.innerHTML = `${videos[current].channelTitle}`;
+  Nowsong.innerHTML = `${cv.title}`;
+  description.innerHTML = `${cv.description}`;
+  from.innerHTML = `${cv.channelTitle}`;
 
-  let date = new Date(videos[current].publishedAt);
+  let date = new Date(cv.publishedAt);
   publishedAt.innerHTML = date.toLocaleDateString();
 }
 
 from.onclick = function () {
-  fetchFunction(videos[current].channelTitle);
-  searchBar.value = videos[current].channelTitle;
+  const cv = currentVideo();
+  if (!cv) return;
+
+  fetchFunction(cv.channelTitle);
+  searchBar.value = cv.channelTitle;
 
   if (window.innerWidth <= 1070) {
     sideBar.classList.add("sideActive");
@@ -1492,7 +1582,7 @@ boxPlayer();
 // Play/pause button toggle
 
 function playPause() {
-  if (player) {
+  if (player && playerReady) {
     if (isPlaying) {
       player.playVideo();
       overlay.style.visibility = "visible";
@@ -1519,7 +1609,7 @@ playOrPause.onclick = function () {
 muteOrUnmute.onclick = function () {
   isMuted = !isMuted;
 
-  if (player) {
+  if (player && playerReady) {
     if (isMuted) {
       player.mute();
       muteOrUnmute.innerHTML = `<ion-icon name="volume-mute" class="mb-[-6px]"></ion-icon>`;
@@ -1530,69 +1620,50 @@ muteOrUnmute.onclick = function () {
   }
 };
 
-// Loop toggle
+// Loop toggle (single-song loop). No need to recreate the player now.
 
 loop.onclick = function () {
-  if (loopMode === "off") {
-    loopMode = "on";
-    loop.style.color = "rgb(0 197 197)";
-  } else {
-    loopMode = "off";
-    loop.style.color = "#3b3b3b";
-  }
-  createPlayer(videos[current].videoId, loopMode);
+  loopMode = loopMode === "off" ? "on" : "off";
+  loop.style.color = loopMode === "on" ? "rgb(0 197 197)" : "#3b3b3b";
 };
 
-// Helper function to setup next or previous video player
-
-// Highlight selected song
+// Highlight the song that is playing (matched by videoId, not by index)
 
 function selectedSongs() {
   const active = musicList.querySelector("ul li.activeSong");
   if (active) active.classList.remove("activeSong");
 
-  const newActive = musicList.querySelector(`ul li:nth-child(${current + 1})`);
+  const v = playingList[current];
+  if (!v) return;
+  const idx = videos.findIndex((x) => x.videoId === v.videoId);
+  if (idx === -1) return;
+
+  const newActive = musicList.querySelector(`ul li:nth-child(${idx + 1})`);
   if (newActive) newActive.classList.add("activeSong");
 }
 
 // Handle YouTube player state changes
 
-function nextPreviousPlayer() {
-  selectedSongs();
-  document.title = `▶️ ${videos[current].title}`;
-  boxPlayer();
-  nowPlay();
-}
-
 function onPlayerStateChange(e) {
+  const loader = document.getElementById("loaderWrapper");
+
   if (e.data === YT.PlayerState.ENDED) {
     if (loopMode === "on") {
-      // ✅ Keep the same current video
-      player.loadVideoById(videos[current].videoId);
+      player.seekTo(0);
       player.playVideo();
-    } else if (loopMode === "off") {
-      player.nextVideo();
     } else {
-      player.nextVideo();
+      playSong(current + 1);
     }
   }
 
   if (e.data === YT.PlayerState.PLAYING) {
     isPlaying = true;
+    errorCount = 0;
+    duration = player.getDuration();
     overlay.style.visibility = "visible";
     musicSlider.style.visibility = "visible";
     playOrPause.innerHTML = `<ion-icon name="pause-circle-sharp"></ion-icon>`;
-    duration = player.getDuration();
-
-    // ✅ Sync index only if NOT in loop single
-    if (loopMode !== "on") {
-      let idx = player.getPlaylistIndex();
-      if (idx !== -1 && idx !== undefined) {
-        current = idx;
-      }
-    }
-
-    nextPreviousPlayer();
+    if (loader) loader.style.visibility = "hidden";
   }
 
   if (e.data === YT.PlayerState.PAUSED) {
@@ -1601,33 +1672,23 @@ function onPlayerStateChange(e) {
     musicSlider.style.visibility = "hidden";
     playOrPause.innerHTML = `<ion-icon name="play-circle"></ion-icon>`;
   }
+
   if (e.data === YT.PlayerState.BUFFERING) {
-    loaderWrapper.style.visibility = "visible";
+    if (loader) loader.style.visibility = "visible";
     overlay.style.visibility = "hidden";
   }
 }
 
-// ======= PREVIOUS =======
-previous.onclick = function () {
-  if (loopMode === "single") {
-    player.loadVideoById(videos[current].videoId);
-    player.playVideo();
-  } else {
-    player.previousVideo();
-  }
-};
-
-// ======= NEXT =======
-next.onclick = function () {
-  player.nextVideo();
-};
+// ======= PREVIOUS / NEXT =======
+previous.onclick = () => playSong(current - 1);
+next.onclick = () => playSong(current + 1);
 
 // Tabs of SideBar
 
 let isClicked = true;
 
 function initialSetup(btnBg1, btnColor1, btnBg2, btnColor2, menuHeaderText) {
-  if (player && isPlaying === true) {
+  if (player && playerReady && isPlaying === true) {
     player.pauseVideo();
     overlay.style.visibility = "hidden";
     musicSlider.style.visibility = "hidden";
@@ -1946,24 +2007,25 @@ const chartSongs = [
   },
 
   {
-    id: "22123983",
-    song: "Shaky",
-    artists: "Sanju Rathod And G-SPXRK",
-    img: "https://source.boomplaymusic.com/group10/M00/06/30/4b234bb9b4b34eb3863d884715b8f20eH3000W3000_320_320.jpg",
+    id: "15026553",
+    song: "Srotoshini",
+    artists: "Sajir Ahmed Snigdho",
+    img: "https://t2.genius.com/unsafe/258x258/https%3A%2F%2Fimages.genius.com%2Fb95f20c6da6be97ced7e428df4cf2f6a.500x500x1.jpg",
+  },
+  {
+    id: "19726275",
+    song: "Chuye Dekho Amay",
+    artists: "Tanveer Evan",
+    img: "https://t2.genius.com/unsafe/258x258/https%3A%2F%2Fimages.genius.com%2F56d5341be82dad278d245ef5cc8fa9d0.1000x1000x1.png",
   },
 
   {
-    id: "22530723",
-    song: "Saiyaara",
-    artists: "Tanishk Bagchi, Faheem Abdullah",
-    img: "https://upload.wikimedia.org/wikipedia/en/4/40/Saiyaara_title_track.png",
+    id: "7631835",
+    song: "Onek kore pabo",
+    artists: "Rano Mojumdar",
+    img: "https://s.mxmcdn.net/images-storage/albums4/3/4/5/0/9/1/70190543_350_350.jpg",
   },
-  {
-    id: "23913530",
-    song: "Sahiba",
-    artists: "Aditya Rikhari",
-    img: "https://a10.gaanacdn.com/gn_img/albums/w4MKPObojg/MKPDBlBrKo/size_m.jpg",
-  },
+
   {
     id: "23594560",
     song: "Kobitar Gaan",
@@ -2014,7 +2076,8 @@ function handleChartSelect(index) {
       let lyrImg = document.getElementById("lyrImg");
       lyrImg.innerHTML = `<img
                       class="
-         w-[100px] h-[100px]8         md:w-[220px] md:h-[180px]
+         w-[100px] h-[100px]
+         md:w-[220px] md:h-[180px]
          rounded-md shadow-md
          object-cover"
                       src=${item.img}
@@ -2031,7 +2094,7 @@ async function fetchLyrics(song) {
   try {
     const res = await fetch(`https://lrclib.net/api/get/${song.id}`);
     const data = await res.json();
-
+    console.log(`${song.id}`);
     const lines = data?.plainLyrics
       ? data.plainLyrics.split("\n").filter(Boolean)
       : ["Lyrics not available"];
