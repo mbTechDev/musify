@@ -639,7 +639,26 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/aRNfSqsgrgE/mqdefault.jpg",
     videoId: "aRNfSqsgrgE",
   },
-
+  {
+    title:
+      "Ae Ajnabee (Official Music Video) - Aditya Rikhari, Ravator, Kutle Khan | Coke Studio Bharat",
+    channelTitle: "Coke Studio India ",
+    description:
+      "Coke Studio Bharat Season 4 opens with #AeAjnabee, a melodic journey into the heart of longing. Love may change its language ...",
+    publishedAt: "2026-03-18T05:30:15Z",
+    thumbnail: "https://i.ytimg.com/vi/ut1rfURWyCo/mqdefault.jpg",
+    videoId: "ut1rfURWyCo",
+  },
+  {
+    title:
+      "Swami Pardesh- Suraj Tratak | Uday Singh Rawat | SIRAZEE | Manju Nautiyal | Latest Pahadi Song",
+    channelTitle: "Suraj Tratak",
+    description:
+      "Bheji Bhula Album the Revolution in Pahadi music ,this album is the sound which is going to take Uttarakhandi music to ...",
+    publishedAt: "2025-08-19T15:08:28Z",
+    thumbnail: "https://i.ytimg.com/vi/spsGFAdr194/mqdefault.jpg",
+    videoId: "spsGFAdr194",
+  },
   {
     title: "Keh de - Banjaare I (Official Video)",
     channelTitle: "MindvsHeart Music",
@@ -1991,10 +2010,10 @@ const chartSongs = [
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaUppCToUrxo91agZeO1W7joytQRkn3U2j6w&s",
   },
   {
-    id: "21935191",
-    song: "Pal Pal",
-    artists: "Afusic and Ali Soomro Music",
-    img: "https://i.scdn.co/image/ab67616d0000b27385c5968be0d0d9c545241124",
+    id: "23775221",
+    song: "Jodi Abar",
+    artists: "Angel Noor",
+    img: "https://t2.genius.com/unsafe/258x258/https%3A%2F%2Fimages.genius.com%2Fcc0b2b56293e719df14141cd1ff0fd03.1000x1000x1.png",
   },
 
   {
