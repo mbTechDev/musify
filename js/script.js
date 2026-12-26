@@ -75,13 +75,13 @@ let singerArray = [
     category: "Best Songs of Habib Wahid",
   },
   {
-    img: "https://i.pinimg.com/736x/7b/7f/65/7b7f654e5179df025975027e1958577e.jpg",
-    singer: "MC STAN",
-    category: "Best Songs of MC STAN",
+    img: "https://assets.thenodmag.com/website-assets/anuvjain_insta_308098cbbf.jpg",
+    singer: "Anuv Jain",
+    category: "Best Songs of Anuv Jain",
   },
   {
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxsbI54ktokVplA0TyHavrhVOeXMXD7uihCH-ABRGX8C7yHGy-",
-    singer: "Momina Mustehsan",
+    singer: "Momina",
     category: "Best Songs of Momina Mustehsan",
   },
   {
@@ -110,9 +110,9 @@ let singerArray = [
     category: "Best Songs of Shreya Ghoshal",
   },
   {
-    img: "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHYJSmaCdcDDhvzqJ55_qaLqymevlOjUw_tvPWYeZnp29XguVx",
-    singer: "Armaan Malik",
-    category: "Best Songs of Armaan Malik",
+    img: "https://www.allaboutmusic.in/wp-content/uploads/2026/08/Aditya-Rikhari.png",
+    singer: "Aditya Rikhari",
+    category: "Best Songs of Aditya Rikhari",
   },
 ];
 
@@ -483,15 +483,7 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/ebZj_nrmH-c/mqdefault.jpg",
     videoId: "ebZj_nrmH-c",
   },
-  {
-    title: "Vellake Song Lyrics - Alekhya Harika | Vinay Shanmukh | Sugi Vijay",
-    channelTitle: "Aesthetic Feel",
-    description:
-      "Vellake Song Lyrics - Alekhya Harika | Vinay Shanmukh | Sugi Vijay #vellake #sugivijay #vinayshanmukh ...",
-    publishedAt: "10/13/2023",
-    thumbnail: "https://i.ytimg.com/vi/c0Xx8g2corI/mqdefault.jpg",
-    videoId: "c0Xx8g2corI",
-  },
+
   {
     title: "BbY WOw - KAROL G, Judeline &amp; rusowsky (lyrics)",
     channelTitle: "lyrics land",
@@ -580,17 +572,42 @@ let originalVideos = [
     thumbnail: "https://i.ytimg.com/vi/55BS8QO5C9o/mqdefault.jpg",
     videoId: "55BS8QO5C9o",
   },
-
   {
-    title: "AUR - Tu hai kahan (Lyrics)",
-    channelTitle: "Vibe Music",
+    title:
+      "REHLE MERE KOL | Simran Choudhary, @adityarikhari , @Hitenmusic  | Official Music Video 2025",
+    channelTitle: "Simran Choudhary",
     description:
-      "AUR - Tu hai kahan Stream/Download: https://spotify.link/Vx27hu2KUDb • AUR • • https://www.instagram.com/aurmusic_ (Lyrics): ...",
-    publishedAt: "2023-10-18T14:04:42Z",
-    thumbnail: "https://i.ytimg.com/vi/8GkPMG8IwBQ/mqdefault.jpg",
-    videoId: "8GkPMG8IwBQ",
+      "REHLE MERE KOL is all about longing for your love to return back home and hold you tight. It's about the touch that brings comfort ...",
+    publishedAt: "2025-01-25T16:22:04Z",
+    thumbnail: "https://i.ytimg.com/vi/YUyze3hvKFo/mqdefault.jpg",
+    videoId: "YUyze3hvKFo",
   },
-
+  {
+    title: "Anxmus - Agantuk (Slowed & Reverb)",
+    channelTitle: "Anxmus Music",
+    description:
+      "Anxmus - Agantuk (Slowed & Reverb) stream this song on Spotify ...",
+    publishedAt: "2025-03-23T07:04:57Z",
+    thumbnail: "https://i.ytimg.com/vi/0G0f6m6wMKk/mqdefault.jpg",
+    videoId: "0G0f6m6wMKk",
+  },
+  {
+    title: "Ariyan - Bhalobashar Raja | Official Music Video",
+    channelTitle: "Ariyan Chowdhury",
+    description:
+      "Ariyan - Bhalobashar Raja | Official Music Video “Bhalobashar Raja” is a disco-funk pop Bangla song by Ariyan Chowdhury.",
+    publishedAt: "2026-01-23T11:00:06Z",
+    thumbnail: "https://i.ytimg.com/vi/Tw7G0w4Qur4/mqdefault.jpg",
+    videoId: "Tw7G0w4Qur4",
+  },
+  {
+    title: "Kangana Tera Ni (Lyrics ) | Speedup | Abeer Arora",
+    channelTitle: "LostWaves 🎶",
+    description: "kanganaterani #lyrics #speedup #abeerarora.",
+    publishedAt: "2026-11-15T14:30:13Z",
+    thumbnail: "https://i.ytimg.com/vi/ArCVJK7OkNg/mqdefault.jpg",
+    videoId: "ArCVJK7OkNg",
+  },
   {
     title: "Beni Khuley বেণী খুলে habib wahid New Video Song",
     channelTitle: "Ovijit Dey",
@@ -600,14 +617,13 @@ let originalVideos = [
     videoId: "v6KFnWap6rY",
   },
   {
-    title:
-      "Shibu, Hasan Raheem & Umair - 10 E 10 (Official Lyrics Video) | #freshsound",
-    channelTitle: "#freshsound",
+    title: "35 | Sanjoy | Pritom Hasan | Arzeen (Official Music Video)",
+    channelTitle: "Qinetic Music",
     description:
-      "Shibu, Hasan Raheem & Umair - 10 E 10 (Official Lyrics Video) | #freshsound Beat Produced by Umair & Shibu Written by Shibu ...",
-    publishedAt: "2026-05-07T17:59:06Z",
-    thumbnail: "https://i.ytimg.com/vi/ZiRRCrju_jE/mqdefault.jpg",
-    videoId: "ZiRRCrju_jE",
+      "Dance with Sanjoy, Pritom & Arzeen here: https://35.business Audio Credits: Singer: Pritom Hasan, Arzeen Lyrics: Pritom Hasan, ...",
+    publishedAt: "2026-12-24T14:00:04Z",
+    thumbnail: "https://i.ytimg.com/vi/L3hRWgUGgvw/mqdefault.jpg",
+    videoId: "L3hRWgUGgvw",
   },
   {
     title: "Tanveer Evan - Akash (আকাশ) | Official Music Video",
@@ -2066,6 +2082,21 @@ chartSongs.forEach((item, index) => {
   chartList.appendChild(li);
 });
 
+document.getElementById("searchAndPlay").onclick = () => {
+  const title = document.getElementById("song").textContent.trim();
+  const artist = document
+    .getElementById("artists")
+    .textContent.replace("Artists :", "")
+    .trim();
+
+  if (!title) return;
+
+  document.getElementById("searchBar").value = `${title} ${artist}`;
+  submit.onclick(); // search only
+
+  if (window.innerWidth <= 1070) sideBar.classList.add("sideActive");
+};
+
 /* ---------- CHART CLICK ---------- */
 function handleChartSelect(index) {
   const item = chartSongs[index];
@@ -2153,10 +2184,105 @@ function renderLyrics() {
 
 /* ---------- DOWNLOAD ---------- */
 function downloadLyrics() {
-  html2canvas(document.getElementById("lyricsBox")).then((canvas) => {
+  html2canvas(document.getElementById("lyricsBox"), {
+    backgroundColor: "#fff",
+    scale: 2,
+    onclone: (doc) => {
+      doc.getElementById("lyricsBox").style.cssText =
+        "height:auto; max-height:none; overflow:visible; box-shadow:none; border:0; opacity:1; padding:30px; background:#fff";
+    },
+  }).then((canvas) => {
     const link = document.createElement("a");
     link.href = canvas.toDataURL("image/png");
     link.download = currentLyrics.title + ".png";
     link.click();
   });
 }
+
+// ===== BLUETOOTH / HEADSET / LOCK SCREEN CONTROLS =====
+// Load this AFTER your main script.
+(function () {
+  if (!("mediaSession" in navigator)) return;
+
+  // The YouTube iframe owns its own media session, so the page plays a
+  // silent 10s loop to receive the headset buttons itself.
+  function silentWavUrl(seconds) {
+    const rate = 8000;
+    const size = rate * seconds;
+    const view = new DataView(new ArrayBuffer(44 + size));
+    const text = (pos, s) =>
+      [...s].forEach((c, i) => view.setUint8(pos + i, c.charCodeAt(0)));
+
+    text(0, "RIFF");
+    view.setUint32(4, 36 + size, true);
+    text(8, "WAVEfmt ");
+    view.setUint32(16, 16, true);
+    view.setUint16(20, 1, true); // PCM
+    view.setUint16(22, 1, true); // mono
+    view.setUint32(24, rate, true);
+    view.setUint32(28, rate, true);
+    view.setUint16(32, 1, true);
+    view.setUint16(34, 8, true); // 8-bit
+    text(36, "data");
+    view.setUint32(40, size, true);
+    for (let i = 0; i < size; i++) view.setUint8(44 + i, 128); // silence
+
+    return URL.createObjectURL(new Blob([view], { type: "audio/wav" }));
+  }
+
+  const silent = new Audio(silentWavUrl(10));
+  silent.loop = true;
+
+  const keepSession = () => silent.play().catch(() => {});
+
+  function setState(playing) {
+    navigator.mediaSession.playbackState = playing ? "playing" : "paused";
+    if (playing) keepSession();
+    else silent.pause();
+  }
+
+  function showSong() {
+    const song = playingList[current];
+    if (!song) return;
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: song.title,
+      artist: song.channelTitle,
+      artwork: [{ src: song.thumbnail, sizes: "320x180", type: "image/jpeg" }],
+    });
+  }
+
+  function setActions() {
+    const actions = {
+      previoustrack: () => playSong(current - 1),
+      nexttrack: () => playSong(current + 1),
+      play: () => {
+        if (player && playerReady) player.playVideo();
+        setState(true);
+      },
+      pause: () => {
+        if (player && playerReady) player.pauseVideo();
+        setState(false);
+      },
+    };
+    Object.entries(actions).forEach(([name, handler]) => {
+      navigator.mediaSession.setActionHandler(name, handler);
+    });
+  }
+
+  // Hook into your existing functions
+  const originalPlaySong = playSong;
+  playSong = function (index) {
+    if (!playingList.length) return;
+    keepSession();
+    originalPlaySong(index);
+    setActions();
+    showSong();
+  };
+
+  const originalStateChange = onPlayerStateChange;
+  onPlayerStateChange = function (e) {
+    originalStateChange(e);
+    if (e.data === YT.PlayerState.PLAYING) setState(true);
+    if (e.data === YT.PlayerState.PAUSED) setState(false);
+  };
+})();
